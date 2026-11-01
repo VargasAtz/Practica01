@@ -1,0 +1,14 @@
+# Archivos temporales y binarios de PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# Configuraciones locales de VS Code
+.vscode/.browse.c_cpp_properties.json
+.vscode/.c_cpp_properties.json
+.vscode/launch.json
+.vscode/c_cpp_properties.json
+
+# Archivos de entorno y temporales del sistema
+.DS_Store
+Thumbs.db
